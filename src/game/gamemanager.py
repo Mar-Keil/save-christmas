@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 
 from content.airplane import manager as airplane
+from content.generator import manager as generator
 from content.reindeer import manager as reindeer
 from content.workshop import manager as workshop
 from game import gameinit
@@ -11,6 +12,7 @@ scenes = [
     airplane.play,
     reindeer.play,
     workshop.play,
+    generator.play,
 ]
 
 
