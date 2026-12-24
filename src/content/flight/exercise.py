@@ -3,7 +3,7 @@ from helpers.console import console, dialogue, line, new_page, pause
 from . import dialog
 
 
-ROUTES = ("LGRL", "LRGG", "RGLR", "GLRR", "RRGL")
+ROUTES = ("LGRL",)
 DIRECTIONS = ("L", "G", "R")
 CROSSINGS = len(ROUTES[0])
 TOTAL_ROUTES = len(DIRECTIONS) ** CROSSINGS

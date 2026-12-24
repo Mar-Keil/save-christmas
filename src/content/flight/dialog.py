@@ -28,7 +28,10 @@ def start_dialog() -> None:
 
 def probability_dialog(safe_routes: int) -> None:
     line()
-    dialogue("Elbert", f"Davon funktionieren genau {safe_routes}.")
+    if safe_routes == 1:
+        dialogue("Elbert", "Davon funktioniert genau eine.")
+    else:
+        dialogue("Elbert", f"Davon funktionieren genau {safe_routes}.")
     dialogue("Weihnachtsmann", "Das klingt doch gar nicht so schlecht.")
     dialogue("Weihnachtsmann", "Wie hoch ist dann meine Überlebenswahrscheinlichkeit, wenn ich einfach zufällig fliege?")
 
