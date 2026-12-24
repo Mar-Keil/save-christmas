@@ -1,4 +1,4 @@
-from helpers.console import line, pause
+from helpers.console import line
 
 from . import dialog, exercise
 
@@ -17,4 +17,3 @@ def play(name: str) -> None:
 
     line()
     dialog.end_dialog(name)
-    pause()

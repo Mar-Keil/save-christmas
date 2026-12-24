@@ -15,4 +15,3 @@ def play(name: str) -> None:
 
     line()
     dialog.end_dialog()
-    pause()

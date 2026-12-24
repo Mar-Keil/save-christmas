@@ -26,9 +26,9 @@ def start_dialog() -> None:
     thought("Natürlich.")
 
 
-def probability_dialog() -> None:
+def probability_dialog(safe_routes: int) -> None:
     line()
-    dialogue("Elbert", "Davon funktionieren genau drei.")
+    dialogue("Elbert", f"Davon funktionieren genau {safe_routes}.")
     dialogue("Weihnachtsmann", "Das klingt doch gar nicht so schlecht.")
     dialogue("Weihnachtsmann", "Wie hoch ist dann meine Überlebenswahrscheinlichkeit, wenn ich einfach zufällig fliege?")
 

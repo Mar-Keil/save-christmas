@@ -65,6 +65,3 @@ def end_dialog(name: str) -> None:
 
     dialogue("Du", "Oha.")
     dialogue("Rudolf", "...")
-
-    pause()
-    new_page()

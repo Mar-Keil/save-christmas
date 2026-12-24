@@ -9,4 +9,3 @@ def play(name: str) -> None:
     new_page()
     exercise.sort_gifts()
     dialog.end_dialog()
-    pause()

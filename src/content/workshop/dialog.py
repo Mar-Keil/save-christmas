@@ -2,6 +2,8 @@ from helpers.console import description, dialogue, line, new_page, pause, though
 
 
 def start_dialog(name: str) -> None:
+    new_page()
+
     description("Ihr landet vor dem Rentierstall.")
     description("Vor dem Eingang wartet bereits eine Elfe auf dich.")
 
