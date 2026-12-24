@@ -1,4 +1,4 @@
-from style.console import description, dialogue, line, new_page, pause, thought
+from helpers.console import console, description, dialogue, line, new_page, pause, thought
 
 
 def prolog() -> None:
@@ -47,3 +47,11 @@ def prolog() -> None:
     dialogue("Esi Eisbär", "Magst du ihn mir nochmal sagen?")
     line()
     thought("Digga, da entführt er mich schon und weiß nicht einmal, wie ich heiße.")
+
+
+def name_prompt() -> str:
+    return console.input("[bold cyan]Du: [/]Ich bin ")
+
+
+def invalid_name() -> None:
+    dialogue("Esi Eisbär", "Was laberst du? Das ist doch kein Name.")

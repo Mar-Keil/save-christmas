@@ -2,11 +2,11 @@ import json
 
 from pathlib import Path
 
-from content.airplane import cargodoor
+from content.airplane import manager as airplane
 from game import gameinit
 
 scenes = [
-    cargodoor.play,
+    airplane.play,
 ]
 
 
