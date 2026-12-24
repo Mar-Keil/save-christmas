@@ -7,6 +7,7 @@ from content.end import dialog as end
 from content.flight import manager as flight
 from content.generator import manager as generator
 from content.reindeer import manager as reindeer
+from content.title import show_title
 from content.workshop import manager as workshop
 from game import gameinit
 from helpers.console import console, pause
@@ -35,6 +36,8 @@ def ask_to_continue() -> bool:
 
 
 def start(path: Path) -> None:
+    show_title()
+
     if not path.is_file():
         gameinit.new_game(path)
 
