@@ -4,7 +4,7 @@ from helpers.console import console, dialogue, line
 def solve(area: str, equation: str, solution: int) -> None:
     line()
     console.print(f"[bold cyan]{area}[/]")
-    console.print(equation)
+    console.print(equation, highlight=False)
 
     while True:
         try:
